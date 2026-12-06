@@ -1,0 +1,14 @@
+
+# Compiled program
+relief.exe
+*.o
+
+# Temporary files
+Temp.dat
+*.tmp
+
+# VS Code settings
+.vscode/
+
+# Backup files
+Backup.dat
